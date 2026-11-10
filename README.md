@@ -1,89 +1,84 @@
-### Hi, I am Mesay Abebe.
+# Hi, I'm Mesay Abebe
 
-🔭 I’m currently working on building full-stack projects, experimenting with AI/ML.  
-👯 I’m looking to collaborate on AI projects, backend-heavy apps, and open-source tools.  
-🤝 I’m looking for help with system design, architecture decisions, and writing cleaner, more scalable code.  
-🌱 I’m currently learning Machine Learning, advanced backend concepts, and improving my problem-solving skills.  
+### Software Engineer · Backend Development · AI/ML
 
-📫 How to reach me: **kabetomesay@gmail.com**
+I enjoy turning ideas into software, solving challenging problems, and understanding how things work under the hood.
+
+My interests span backend engineering, system design, and intelligent applications. I like exploring ideas, experimenting with technologies, and turning what I learn into practical solutions.
+
+- Currently building full-stack applications and experimenting with AI-powered solutions.
+- Exploring Machine Learning, algorithms, and scalable system architecture.
+- Interested in backend engineering, distributed systems, and thoughtful software design.
+- Open to collaborating on backend-heavy applications, AI/ML projects, and open-source tools.
+- Always learning, building, and finding better ways to solve problems.
+
+**Reach me:** [kabetomesay@gmail.com](mailto:kabetomesay@gmail.com)
 
 ---
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://golang.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://graphql.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://redis.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" style="margin:6px;"/>
-  </a>
+
+## Technologies I Work With
+
+<table align="center">
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=python" width="45" /><br/>Python
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=js" width="45" /><br/>JavaScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=ts" width="45" /><br/>TypeScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=go" width="45" /><br/>Go
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="45" /><br/>Node.js
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=express" width="45" /><br/>Express
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=react" width="45" /><br/>React
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=graphql" width="45" /><br/>GraphQL
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="45" /><br/>MongoDB
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=postgres" width="45" /><br/>PostgreSQL
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=mysql" width="45" /><br/>MySQL
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=redis" width="45" /><br/>Redis
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=rabbitmq" width="45" /><br/>RabbitMQ
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=docker" width="45" /><br/>Docker
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=git" width="45" /><br/>Git
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=github" width="45" /><br/>GitHub
+    </td>
+  </tr>
+</table>
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Mesay-AK&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
-
----
-
-<!-- GitHub Stats -->
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://nirzak-streak-stats.vercel.app/?user=Mesay-AK&theme=dark&hide_border=false"/>
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mesay-AK&theme=dark&hide_border=false&layout=compact"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<!-- Top Languages -->
-<div align="center">
-</div>
-
----
-
-[![](https://visitcount.itsvg.in/api?id=Mesay-AK&icon=0&color=0)](https://visitcount.itsvg.in)
-
-
-
